@@ -1,0 +1,57 @@
+{
+  "three": "0.160.0",
+  "vendoredAt": "2026-09-19T13:42:53.887Z",
+  "totalKB": 1298,
+  "files": [
+    {
+      "rel": "build/three.module.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 1272972
+    },
+    {
+      "rel": "examples/jsm/controls/OrbitControls.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 29868
+    },
+    {
+      "rel": "examples/jsm/postprocessing/EffectComposer.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 4651
+    },
+    {
+      "rel": "examples/jsm/postprocessing/RenderPass.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 1915
+    },
+    {
+      "rel": "examples/jsm/postprocessing/ShaderPass.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 1576
+    },
+    {
+      "rel": "examples/jsm/postprocessing/MaskPass.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 2231
+    },
+    {
+      "rel": "examples/jsm/postprocessing/Pass.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 1706
+    },
+    {
+      "rel": "examples/jsm/postprocessing/UnrealBloomPass.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 12406
+    },
+    {
+      "rel": "examples/jsm/shaders/CopyShader.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 571
+    },
+    {
+      "rel": "examples/jsm/shaders/LuminosityHighPassShader.js",
+      "from": "https://cdn.jsdelivr.net/npm/three@0.160.0/",
+      "bytes": 1192
+    }
+  ]
+}
